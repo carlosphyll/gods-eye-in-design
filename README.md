@@ -1,8 +1,34 @@
-# God's Eye in Design
+<div align="center">
 
-![Before and after on a settings screen: 158 problems flagged by the audit before, 2 after one pass of the skill. Contrast failures 22 to 0, off-grid spacing 85 to 0, controls the keyboard can't reach 9 to 0, signs of a generated page 8 to 0.](.github/before-after.png)
+<h1>God's Eye in Design</h1>
 
-An agent skill that reviews and improves product screens that already exist. It works in three passes, always in the same order: revenue, rhythm and rigor. Everything it needs is in this folder, including a script that measures the live page.
+<p>Point your agent at a screen you already have.<br>It measures what's wrong, scores it from 0 to 40 and fixes it in three passes: revenue, rhythm and rigor.</p>
+
+[![Agent Skill](https://img.shields.io/badge/Agent-Skill-5b4ee6)](SKILL.md)
+[![Runs in Claude Code](https://img.shields.io/badge/runs_in-Claude_Code-d97757)](#install)
+[![License: MIT](https://img.shields.io/github/license/carlosphyll/gods-eye-in-design)](LICENSE)
+[![Principles: 67](https://img.shields.io/badge/principles-67-2ea44f)](references/revenue.md)
+[![Audit checks: 54](https://img.shields.io/badge/audit_checks-54-2ea44f)](#the-audit-script)
+[![Last commit](https://img.shields.io/github/last-commit/carlosphyll/gods-eye-in-design)](https://github.com/carlosphyll/gods-eye-in-design/commits/main)
+[![Sponsor](https://img.shields.io/badge/Sponsor-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/carlosphyll)
+
+<p>
+<a href="#install">Install</a> ·
+<a href="#what-it-delivers">What it delivers</a> ·
+<a href="#the-audit-script">Audit script</a> ·
+<a href="#whats-inside">What's inside</a> ·
+<a href="https://github.com/sponsors/carlosphyll">Sponsor</a>
+</p>
+
+<img src=".github/before-after.png" width="100%" alt="Before and after on a settings screen: 158 problems flagged by the audit before, 2 after one pass of the skill. Contrast failures 22 to 0, off-grid spacing 85 to 0, controls the keyboard can't reach 9 to 0, signs of a generated page 8 to 0.">
+
+<p>If the skill saves you time, <a href="https://github.com/carlosphyll/gods-eye-in-design/stargazers">star the repo</a> so more people can find it.</p>
+
+</div>
+
+## How it works
+
+Everything the skill needs is in this folder, including a script that measures the live page. It works in three passes, always in the same order:
 
 | Pass | Question |
 |---|---|
