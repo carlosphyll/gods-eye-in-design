@@ -64,6 +64,21 @@ It was checked against test pages with planted problems (it catches them) and ag
 
 ## Install
 
+In Claude Code (2.1.275 or later), one line:
+
+```
+/plugin install gods-eye-in-design --marketplace carlosphyll/gods-eye-in-design
+```
+
+On an older Claude Code, add the marketplace first:
+
+```
+/plugin marketplace add carlosphyll/gods-eye-in-design
+/plugin install gods-eye-in-design@gods-eye-in-design
+```
+
+Or clone it straight into your skills folder (works with any agent that reads `SKILL.md`):
+
 ```bash
 git clone https://github.com/carlosphyll/gods-eye-in-design.git ~/.claude/skills/gods-eye-in-design
 ```

@@ -1,0 +1,29 @@
+{
+  "name": "gods-eye-in-design",
+  "owner": {
+    "name": "Carlos Phyll",
+    "url": "https://github.com/carlosphyll"
+  },
+  "metadata": {
+    "description": "Agent skill that reviews, scores (0 to 40) and improves existing UI screens in three passes: revenue, rhythm and rigor."
+  },
+  "plugins": [
+    {
+      "name": "gods-eye-in-design",
+      "description": "Review, score (0 to 40) and improve existing pages and screens: conversion and retention, spacing and layout, accessibility and finish. Ships a read-only page audit script.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Carlos Phyll",
+        "url": "https://github.com/carlosphyll"
+      },
+      "homepage": "https://github.com/carlosphyll/gods-eye-in-design",
+      "repository": "https://github.com/carlosphyll/gods-eye-in-design",
+      "license": "MIT",
+      "category": "design",
+      "keywords": ["design-review", "ux", "accessibility", "wcag", "conversion", "ui-audit"],
+      "source": "./",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
