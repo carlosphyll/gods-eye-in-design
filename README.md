@@ -1,5 +1,7 @@
 # God's Eye in Design
 
+![Before and after on a settings screen: 158 problems flagged by the audit before, 2 after one pass of the skill. Contrast failures 22 to 0, off-grid spacing 85 to 0, controls the keyboard can't reach 9 to 0, signs of a generated page 8 to 0.](.github/before-after.png)
+
 An agent skill that reviews and improves product screens that already exist. It works in three passes, always in the same order: revenue, rhythm and rigor. Everything it needs is in this folder, including a script that measures the live page.
 
 | Pass | Question |
@@ -59,6 +61,10 @@ Then ask your agent to review or improve a screen: "review the settings page", "
 ## Your project's notes
 
 The skill starts by reading the project's own context: `DESIGN.md`, `PRODUCT.md`, theme tokens and components. It works better with a short design notes file that lists what must survive a refinement (the signature elements, the surfaces, the tokens) and the known issues per page. [`references/project-notes-template.md`](references/project-notes-template.md) is a template for one. Keep it in your repository, for example as `docs/design-notes.md`.
+
+## Sponsors
+
+Sponsors keep the skill free and maintained. [Become a sponsor](https://github.com/sponsors/carlosphyll) to see your name or your company's logo here.
 
 ## License
 
