@@ -66,4 +66,4 @@ The skill starts by reading the project's own context: `DESIGN.md`, `PRODUCT.md`
 
 ## Author
 
-Made by Carlos Phyll ([GitHub](https://github.com/carlosphyll) · [Instagram](https://instagram.com/carlosphyll)). If the skill helped you, a star on the repository helps other people find it.
+Made by Carlos Phyll ([GitHub](https://github.com/carlosphyll) · [Instagram](https://instagram.com/carlosphyll)). If the skill helped you, a star on the repository helps other people find it, and [sponsoring](https://github.com/sponsors/carlosphyll) keeps it free and maintained.
